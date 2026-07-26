@@ -1,0 +1,9 @@
+url,https_status,domain_age,ssl_valid,suspicious_keyword,upi_verified,fraud
+amazon.in,1,20,1,0,1,0
+flipkart.com,1,18,1,0,1,0
+paytm.com,1,15,1,0,1,0
+phonepe.com,1,12,1,0,1,0
+fake-offer.xyz,0,2,0,1,0,1
+free-gift-payment.xyz,0,5,0,1,0,1
+unknown-shop.xyz,0,1,0,1,0,1
+secure-payment-help.xyz,0,3,0,1,0,1

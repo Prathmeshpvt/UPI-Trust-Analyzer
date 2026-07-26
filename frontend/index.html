@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>UPI Trust Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🔐 UPI Trust Analyzer</h1>
+     <button id="themeBtn" onclick="toggleTheme()">🌙</button>
+
+      <input
+    type="text"
+    id="url"
+    placeholder="Enter Website URL"
+    onkeydown="handleEnter(event)">
+
+<input
+    type="text"
+    id="upi"
+    placeholder="Enter UPI ID (9876543210@ybl)"
+    onkeydown="handleEnter(event)">
+ <!-- <input
+    type="file"
+    id="qrImage"
+    accept="image/*">
+
+<button onclick="scanQR()">
+    📷 Scan QR Code
+</button> -->
+<!-- > -->
+
+        <button onclick="checkWebsite()">
+            Analyze Website
+        </button>
+        <button onclick="downloadPDF()">
+    📄 Download Report
+</button>
+<div class="dashboard">
+
+    <div class="dash-card">
+        <h3>Total Scans</h3>
+        <h2 id="totalScans">0</h2>
+    </div>
+
+    <div class="dash-card">
+        <h3>Safe</h3>
+        <h2 id="safeScans">0</h2>
+    </div>
+
+    <div class="dash-card">
+        <h3>Risky</h3>
+        <h2 id="riskScans">0</h2>
+    </div>
+
+    <div class="dash-card">
+        <h3>Average Trust</h3>
+        <h2 id="avgScore">0%</h2>
+    </div>
+
+</div>
+        <div id="result"></div>
+      <div class="history-header">
+    <h2>Recent Scans</h2>
+
+    <button class="clear-btn" onclick="clearHistory()">
+        🗑 Clear
+    </button>
+</div>
+
+<table id="historyTable">
+    <thead>
+        <tr>
+            <th>Website</th>
+            <th>Trust Score</th>
+            <th>Result</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+    </tbody>
+</table>
+
+    </div>
+
+    <!-- jsPDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!-- Your JavaScript -->
+    <script src="script.js"></script>
+
+
+    <footer class="footer">
+
+    <h3>🔒 UPI Trust Analyzer</h3>
+
+    <p>Website Security & UPI Fraud Detection System</p>
+
+    <p>Final Year Engineering Project</p>
+
+    <p>Developed by <b>Prathmesh Chopada/b></p>
+
+    <p>2026 © All Rights Reserved</p>
+
+</footer>
+
+</footer>
+
+</body>
+
+</html>
