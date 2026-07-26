@@ -1,0 +1,15 @@
+Flask
+Flask-Cors
+gunicorn
+requests
+tldextract
+validators
+python-whois
+pyOpenSSL
+opencv-python-headless
+pyzbar
+Pillow
+joblib
+scikit-learn
+pandas
+numpy
