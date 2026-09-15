@@ -1,0 +1,20 @@
+# Secret files
+.env
+.env.*
+backend/config.py
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# Generated screenshots
+backend/screenshots/
+screenshots/
+
+# Database files
+*.db

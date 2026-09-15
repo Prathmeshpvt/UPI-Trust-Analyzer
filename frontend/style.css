@@ -429,3 +429,24 @@ body{
     margin:5px 0;
 
 }
+
+.ocr-box{
+    background:#f5f5f5;
+    border:1px solid #ccc;
+    padding:10px;
+    border-radius:8px;
+    white-space:pre-wrap;
+    max-height:200px;
+    overflow:auto;
+    margin-bottom:15px;
+    font-family:monospace;
+}
+
+.brand-box{
+    background:#eef8ff;
+    border:1px solid #4da6ff;
+    padding:10px;
+    border-radius:8px;
+    margin-bottom:15px;
+    font-weight:bold;
+}
